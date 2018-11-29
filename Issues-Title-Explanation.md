@@ -8,7 +8,7 @@ Basic Implementation, make it so it atleast work.
 Add animation to Item
 
 ### Game Feel
-Improve its mechanicfeeling. Tweak it to make it feel good.
+Improve its mechanic feeling. Tweak it to make it feel good.
 
 ### Core
 Explanation for core mechanics we need.
