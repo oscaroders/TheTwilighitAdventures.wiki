@@ -22,3 +22,6 @@ A level to test a specific item. Will not
 
 ### Research
 A topic that we need so ask about / find solutions to
+
+### Suggestion
+A suggestion, what we can improve or do that is not planned
