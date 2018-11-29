@@ -1,14 +1,16 @@
+#### **Type**:*Item* 
+
 ### Mechanic:
 Basic Implementation, make it so it atleast work.
 
 ### Animation:
 Add animation to Item
 
-### Game Feel
+### Game Feel:
 Improve its mechanic feeling. Tweak it to make it feel good.
 
-### Optimize
+### Optimize:
 Improve performance/ code of item
 
-### Core
+### Core:
 Explanation for core mechanics we need.
