@@ -19,3 +19,6 @@ Explanation for core mechanics we need.
 
 ### Test Level:
 A level to test a specific item. Will not 
+
+### Research
+A topic that we need so ask about / find solutions to
