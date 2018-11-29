@@ -1,14 +1,14 @@
 # Titles explanation
 
 
-## Mechanic:
-Basic Implementationn, make it so it atleast work.
+### Mechanic:
+Basic Implementation, make it so it atleast work.
 
-## Animation:
+### Animation:
 Add animation to Item
 
-## Game Feel
+### Game Feel
 Improve its mechanicle feeling.
 
-## Core
+### Core
 Explanation for core mechanics we need.
