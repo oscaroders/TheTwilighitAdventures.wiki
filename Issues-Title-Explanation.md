@@ -3,7 +3,7 @@ Example:
 - Mechanic : Jump
 ## Types:
 ### Mechanic:
-Basic Implementation, make it so it atleast work.
+Basic Implementation, make it so it at least work.
 
 ### Animation:
 Add animation to Item
@@ -16,3 +16,6 @@ Improve performance/ code of item
 
 ### Core:
 Explanation for core mechanics we need.
+
+### Test Level:
+A level to test a specific item. Will not 
