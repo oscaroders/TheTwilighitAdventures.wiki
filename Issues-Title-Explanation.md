@@ -1,5 +1,6 @@
 #### **Type**:*Item* 
-
+Example:
+- Mechanic:Jump
 ## Types:
 ### Mechanic:
 Basic Implementation, make it so it atleast work.
