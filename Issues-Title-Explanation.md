@@ -10,5 +10,8 @@ Add animation to Item
 ### Game Feel
 Improve its mechanic feeling. Tweak it to make it feel good.
 
+### Optimize
+Improve performance/ code of item
+
 ### Core
 Explanation for core mechanics we need.
