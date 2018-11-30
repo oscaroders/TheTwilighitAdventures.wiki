@@ -1,6 +1,7 @@
 EASY:
 
-1. Plattform Movement
+* Plattform Movement
+
 MEDIUM:
 
 * Change levels between Up and Down(Level Oriantation)
