@@ -11,6 +11,7 @@ MEDIUM:
 * Puzzles system
 * Tutorial Level
 * Rooms that introduces new elements to the player
+
 HARD:
 
 1. Lantern Light in Down (Visablity)
