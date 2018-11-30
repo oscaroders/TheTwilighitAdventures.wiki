@@ -14,5 +14,5 @@ MEDIUM:
 
 HARD:
 
-1. Lantern Light in Down (Visablity)
-1. Eve, Swing, Drag with whip
+* Lantern Light in Down (Visablity)
+* Eve, Swing, Drag with whip
