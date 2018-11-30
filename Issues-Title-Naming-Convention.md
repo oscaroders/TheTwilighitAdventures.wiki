@@ -20,8 +20,8 @@ Explanation for core mechanics we need.
 ### Test Level:
 A level to test a specific item. Will not 
 
-### Research
+### Research:
 A topic that we need so ask about / find solutions to
 
-### Suggestion
+### Suggestion:
 A suggestion, what we can improve or do that is not planned
