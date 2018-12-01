@@ -2,7 +2,7 @@
 Example:
 - Mechanic : Jump
 ## Types:
-### Design:
+### Plan:
 Plan and discuss item, how it should be implemented, its behaviors and additonal task.  Need a planned meeting.
 
 ### Mechanic:
