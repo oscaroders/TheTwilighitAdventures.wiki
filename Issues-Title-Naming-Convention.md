@@ -5,6 +5,9 @@ Example:
 ### Plan:
 Plan and discuss item, how it should be implemented, its behaviors and additonal task.  Need a planned meeting.
 
+### Design
+Write down, Sketch item.
+
 ### Mechanic:
 Basic Implementation, make it so it at least work.
 
