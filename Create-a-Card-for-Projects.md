@@ -14,5 +14,5 @@
 1. När man känner sig nöjd eller klar klicka på **Submit New Issue**. Då kommer den läggas till i de projeket som valdes innan.
 
 ### Related to Issues
-* [Working with Issues]()
+* [Working with Issues](https://github.com/oscaroders/TheTwilighitAdventures/wiki/Working-with-Issues)
 * [Working with Projects]()
