@@ -11,7 +11,7 @@
 1. Klicka sen på **Projects(Board/Tavla)**, lägg till i de projects den kommer vara i.
 ![skarmklipp4](https://user-images.githubusercontent.com/16019589/49459347-241e2580-f7ef-11e8-8ee6-d9f259b36bdd.PNG)
 
-1. När man känner sig nöjd eller klar klicka på **Submit New Issue**. Då kommer den läggas till i de projeket som valdes innan. 
+1. När man känner sig nöjd eller klar klicka på **Submit New Issue**. Då kommer den läggas till i de projeket som valdes innan.
 
 ### Related to Issues
 * [Working with Issues]()
